@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Abdul Ahad 👋
 
-<!--
-**Ahad221/Ahad221** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior AI/ML Engineer based in Rawalpindi, Pakistan. I build LLM applications
+(RAG, embeddings, evaluation) and ship them as working apps.
 
-Here are some ideas to get you started:
+## What I'm working on
+- Full Stack Development Intern at Codexter Lab (React, Node.js, PostgreSQL)
+- Building: RAG evaluation with MLflow, and a QLoRA fine-tuning project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+- **[AI Interview Coach](https://github.com/Ahad221/interview-coach)**: RAG-based interview
+  simulator with STAR-framework scoring and voice input.
+  [Live demo](https://abdulahad101-interview-coach.hf.space)
+- **[AI Resume Screener](https://github.com/Ahad221/resume-screener)**: scores resumes against
+  job descriptions using BERT embeddings and semantic similarity.
+  [Live demo](https://abdulahad101-resume-screener.hf.space)
+
+## Tech stack
+Python · LangChain · FAISS · Hugging Face · scikit-learn · spaCy · Node.js · PostgreSQL · Git
+
+## Contact
+[LinkedIn](https://www.linkedin.com/in/abdul-ahad-666431317/) · a.ahad02175@gmail.com
